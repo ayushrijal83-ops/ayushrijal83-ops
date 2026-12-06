@@ -50,7 +50,8 @@ def paged(url):
 def main():
     today = dt.datetime.now(dt.timezone.utc).date()
     user = req(f"{API}/users/{USER}")
-    repos = [r for r in paged(f"{API}/users/{USER}/repos?type=owner") if not r["fork"]]
+    repos = [r for r in paged(f"{API}/users/{USER}/repos?type=owner")
+             if not r["fork"] and r["name"].lower() != USER.lower()]  # skip this profile repo
 
     repo_rows, languages = [], {}
     for r in repos:
