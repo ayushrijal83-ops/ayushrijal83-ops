@@ -1,0 +1,422 @@
+{
+ "fetched": "2026-12-06",
+ "user": {
+  "login": "ayushrijal83-ops",
+  "name": "Ayush Rijal",
+  "followers": 6,
+  "public_repos": 16
+ },
+ "totals": {
+  "stars": 3,
+  "forks": 0,
+  "followers": 6,
+  "contributions": 566,
+  "repos": 16
+ },
+ "repos": [
+  {
+   "name": "A-Universe-For-You",
+   "description": "A beautiful web page for you femail friend to express your love",
+   "language": "HTML",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-08-01T14:05:35Z",
+   "fork_dates": []
+  },
+  {
+   "name": "Agriculture_simulator",
+   "description": "**AgroVision Nepal** is a web-based AI agriculture simulator that identifies crops from images, analyzes soil and weather conditions, and provides smart growth and suitability recommendations for Nepal’s farming regions..",
+   "language": "HTML",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-07-23T16:56:41Z",
+   "fork_dates": []
+  },
+  {
+   "name": "AI-lm",
+   "description": "",
+   "language": "Jupyter Notebook",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-10-08T16:12:28Z",
+   "fork_dates": []
+  },
+  {
+   "name": "aiML-rust",
+   "description": "all about my ai ml journey with rust(something new)",
+   "language": "Rust",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-21T12:24:25Z",
+   "fork_dates": []
+  },
+  {
+   "name": "ayushrijal.com.np",
+   "description": "",
+   "language": "CSS",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-12-06T07:08:37Z",
+   "fork_dates": []
+  },
+  {
+   "name": "beach_buggy_ai",
+   "description": "AI-powered gaming assistant for Beach Buggy Racing 2 using hand gestures, blink detection, emotion recognition, voice commands, and conversational AI.",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-08-09T09:10:54Z",
+   "fork_dates": []
+  },
+  {
+   "name": "betterNEPAL",
+   "description": "build for Nepal by X-Man",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-09-20T03:41:33Z",
+   "fork_dates": []
+  },
+  {
+   "name": "cyber-security",
+   "description": "I will going to upload daily basis for 6 months.",
+   "language": "",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-09-04T12:56:47Z",
+   "fork_dates": []
+  },
+  {
+   "name": "Jarvis-AI-Assistant",
+   "description": "",
+   "language": "",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-07-24T03:35:44Z",
+   "fork_dates": []
+  },
+  {
+   "name": "jarvis_assistant",
+   "description": "",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-08-09T07:34:18Z",
+   "fork_dates": []
+  },
+  {
+   "name": "QuickJunction",
+   "description": "complete hotel management software",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-17T09:03:50Z",
+   "fork_dates": []
+  },
+  {
+   "name": "Soc_bot",
+   "description": "An automation bot to post videos on social media.",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-10-14T13:48:00Z",
+   "fork_dates": []
+  },
+  {
+   "name": "video_scliser",
+   "description": "a long video into short for free",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-10-28T07:22:24Z",
+   "fork_dates": []
+  },
+  {
+   "name": "x-man",
+   "description": "X-MAN Team - HackForge Hackathon Project",
+   "language": "Python",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-10-05T13:24:48Z",
+   "fork_dates": []
+  },
+  {
+   "name": "yusha-corporate",
+   "description": "",
+   "language": "",
+   "stars": 0,
+   "forks": 0,
+   "pushed_at": "2026-11-17T05:07:04Z",
+   "fork_dates": []
+  },
+  {
+   "name": "YushaCyber",
+   "description": "A modern cybersecurity learning platform with structured roadmaps, hands-on labs, daily challenges, CTFs, AI-powered learning, and a thriving community.",
+   "language": "Python",
+   "stars": 1,
+   "forks": 0,
+   "pushed_at": "2026-08-15T04:29:57Z",
+   "fork_dates": []
+  }
+ ],
+ "languages": {
+  "Python": 10239540,
+  "HTML": 1603250,
+  "CSS": 857236,
+  "JavaScript": 606973,
+  "Astro": 200369,
+  "Kotlin": 158259,
+  "TypeScript": 99223,
+  "Jupyter Notebook": 33707,
+  "C++": 19279,
+  "Batchfile": 12999,
+  "PowerShell": 11599,
+  "Dockerfile": 2208,
+  "Mako": 2180,
+  "Rust": 44
+ },
+ "daily_contributions": [
+  [
+   "2026-11-07",
+   3
+  ],
+  [
+   "2026-11-08",
+   3
+  ],
+  [
+   "2026-11-09",
+   0
+  ],
+  [
+   "2026-11-10",
+   0
+  ],
+  [
+   "2026-11-11",
+   1
+  ],
+  [
+   "2026-11-12",
+   2
+  ],
+  [
+   "2026-11-13",
+   8
+  ],
+  [
+   "2026-11-14",
+   3
+  ],
+  [
+   "2026-11-15",
+   0
+  ],
+  [
+   "2026-11-16",
+   3
+  ],
+  [
+   "2026-11-17",
+   3
+  ],
+  [
+   "2026-11-18",
+   0
+  ],
+  [
+   "2026-11-19",
+   0
+  ],
+  [
+   "2026-11-20",
+   0
+  ],
+  [
+   "2026-11-21",
+   2
+  ],
+  [
+   "2026-11-22",
+   0
+  ],
+  [
+   "2026-11-23",
+   0
+  ],
+  [
+   "2026-11-24",
+   0
+  ],
+  [
+   "2026-11-25",
+   0
+  ],
+  [
+   "2026-11-26",
+   0
+  ],
+  [
+   "2026-11-27",
+   1
+  ],
+  [
+   "2026-11-28",
+   0
+  ],
+  [
+   "2026-11-29",
+   0
+  ],
+  [
+   "2026-11-30",
+   0
+  ],
+  [
+   "2026-12-01",
+   0
+  ],
+  [
+   "2026-12-02",
+   0
+  ],
+  [
+   "2026-12-03",
+   0
+  ],
+  [
+   "2026-12-04",
+   0
+  ],
+  [
+   "2026-12-05",
+   0
+  ],
+  [
+   "2026-12-06",
+   0
+  ]
+ ],
+ "cumulative_forks": [
+  [
+   "2026-11-07",
+   0
+  ],
+  [
+   "2026-11-08",
+   0
+  ],
+  [
+   "2026-11-09",
+   0
+  ],
+  [
+   "2026-11-10",
+   0
+  ],
+  [
+   "2026-11-11",
+   0
+  ],
+  [
+   "2026-11-12",
+   0
+  ],
+  [
+   "2026-11-13",
+   0
+  ],
+  [
+   "2026-11-14",
+   0
+  ],
+  [
+   "2026-11-15",
+   0
+  ],
+  [
+   "2026-11-16",
+   0
+  ],
+  [
+   "2026-11-17",
+   0
+  ],
+  [
+   "2026-11-18",
+   0
+  ],
+  [
+   "2026-11-19",
+   0
+  ],
+  [
+   "2026-11-20",
+   0
+  ],
+  [
+   "2026-11-21",
+   0
+  ],
+  [
+   "2026-11-22",
+   0
+  ],
+  [
+   "2026-11-23",
+   0
+  ],
+  [
+   "2026-11-24",
+   0
+  ],
+  [
+   "2026-11-25",
+   0
+  ],
+  [
+   "2026-11-26",
+   0
+  ],
+  [
+   "2026-11-27",
+   0
+  ],
+  [
+   "2026-11-28",
+   0
+  ],
+  [
+   "2026-11-29",
+   0
+  ],
+  [
+   "2026-11-30",
+   0
+  ],
+  [
+   "2026-12-01",
+   0
+  ],
+  [
+   "2026-12-02",
+   0
+  ],
+  [
+   "2026-12-03",
+   0
+  ],
+  [
+   "2026-12-04",
+   0
+  ],
+  [
+   "2026-12-05",
+   0
+  ],
+  [
+   "2026-12-06",
+   0
+  ]
+ ]
+}

@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="t">
+<title id="t">GitHub stats for ayushrijal83-ops: 3 stars, 0 forks, 6 followers, 566 contributions last year, 16 repositories</title>
+<style>
+.au{animation:drift 20s ease-in-out infinite alternate}.a1{animation-duration:26s;animation-direction:alternate-reverse}.a2{animation-duration:31s}
+@keyframes drift{from{transform:translate(-30px,-12px) scale(1)}to{transform:translate(40px,18px) scale(1.12)}}
+.bo{animation:float 14s ease-in-out infinite alternate}
+@keyframes float{from{transform:translateY(-12px);opacity:.5}to{transform:translateY(14px);opacity:1}}
+.st{animation:tw 3s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.15}to{opacity:.95}}.rc{animation:rise .9s cubic-bezier(.2,.8,.3,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s cubic-bezier(.4,.1,.2,1) .5s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ar{animation:fade 1.2s ease 1.6s both}@keyframes fade{from{opacity:0}to{opacity:1}}
+.pp{animation:pop .4s ease both}@keyframes pop{from{opacity:0}to{opacity:1}}
+@keyframes dl0{from{stroke-dasharray:0 389.6}to{stroke-dasharray:286.1 389.6}}
+@keyframes dl1{from{stroke-dasharray:0 389.6}to{stroke-dasharray:43.1 389.6}}
+@keyframes dl2{from{stroke-dasharray:0 389.6}to{stroke-dasharray:54.4 389.6}}
+@keyframes ds0{from{stroke-dasharray:0 389.6}to{stroke-dasharray:127.9 389.6}}
+@keyframes ds1{from{stroke-dasharray:0 389.6}to{stroke-dasharray:127.9 389.6}}
+@keyframes ds2{from{stroke-dasharray:0 389.6}to{stroke-dasharray:127.9 389.6}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+ <stop offset="0" stop-color="#030817"/><stop offset=".55" stop-color="#08133a"/><stop offset="1" stop-color="#0f2160"/></linearGradient>
+<radialGradient id="au1"><stop offset="0" stop-color="#3d6dff" stop-opacity=".55"/><stop offset="1" stop-color="#3d6dff" stop-opacity="0"/></radialGradient>
+<radialGradient id="au2"><stop offset="0" stop-color="#6c5cff" stop-opacity=".38"/><stop offset="1" stop-color="#6c5cff" stop-opacity="0"/></radialGradient>
+<radialGradient id="au3"><stop offset="0" stop-color="#38c6ff" stop-opacity=".28"/><stop offset="1" stop-color="#38c6ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="bk"><stop offset="0" stop-color="#bcd3ff" stop-opacity=".5"/><stop offset=".6" stop-color="#7aa7ff" stop-opacity=".12"/><stop offset="1" stop-color="#7aa7ff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r=".9" fill="#7aa7ff" fill-opacity=".16"/></pattern>
+<filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="3.2" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="softglow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/>
+ <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="card"><rect width="1000" height="680" rx="18"/></clipPath></defs>
+<g clip-path="url(#card)">
+<rect width="1000" height="680" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="680" fill="url(#grid)"/>
+<ellipse class="au a0" cx="200" cy="170" rx="450" ry="476" fill="url(#au1)"/>
+<ellipse class="au a1" cx="780" cy="476" rx="420" ry="544" fill="url(#au2)"/>
+<ellipse class="au a2" cx="550" cy="34" rx="350" ry="340" fill="url(#au3)"/>
+<circle class="bo" cx="92" cy="420" r="26" fill="url(#bk)" style="animation-delay:-10.1s;animation-duration:16.7s"/>
+<circle class="bo" cx="631" cy="251" r="22" fill="url(#bk)" style="animation-delay:-6.3s;animation-duration:10.9s"/>
+<circle class="bo" cx="601" cy="192" r="26" fill="url(#bk)" style="animation-delay:-4.5s;animation-duration:15.9s"/>
+<circle class="bo" cx="960" cy="660" r="21" fill="url(#bk)" style="animation-delay:-10.1s;animation-duration:10.7s"/>
+<circle class="bo" cx="289" cy="246" r="12" fill="url(#bk)" style="animation-delay:-8.5s;animation-duration:16.6s"/>
+<circle class="bo" cx="639" cy="390" r="24" fill="url(#bk)" style="animation-delay:-0.4s;animation-duration:14.2s"/>
+<circle class="bo" cx="417" cy="6" r="15" fill="url(#bk)" style="animation-delay:-7.9s;animation-duration:17.3s"/>
+<circle class="bo" cx="580" cy="16" r="12" fill="url(#bk)" style="animation-delay:-4.2s;animation-duration:11.3s"/>
+<circle class="bo" cx="728" cy="610" r="31" fill="url(#bk)" style="animation-delay:-2.6s;animation-duration:15.8s"/>
+<circle class="st" cx="699" cy="347" r="1.3" fill="#fff" style="animation-delay:-2.5s;animation-duration:3.2s"/>
+<circle class="st" cx="717" cy="327" r="0.7" fill="#fff" style="animation-delay:-2.5s;animation-duration:2.6s"/>
+<circle class="st" cx="449" cy="379" r="0.5" fill="#fff" style="animation-delay:-2.6s;animation-duration:2.7s"/>
+<circle class="st" cx="650" cy="232" r="0.5" fill="#fff" style="animation-delay:-4.0s;animation-duration:2.7s"/>
+<circle class="st" cx="156" cy="344" r="0.7" fill="#fff" style="animation-delay:-2.1s;animation-duration:3.7s"/>
+<circle class="st" cx="577" cy="370" r="0.8" fill="#fff" style="animation-delay:-0.8s;animation-duration:4.2s"/>
+<circle class="st" cx="429" cy="354" r="1.3" fill="#fff" style="animation-delay:-0.0s;animation-duration:3.2s"/>
+<circle class="st" cx="563" cy="37" r="1.2" fill="#fff" style="animation-delay:-1.6s;animation-duration:3.3s"/>
+<circle class="st" cx="194" cy="657" r="0.5" fill="#fff" style="animation-delay:-3.3s;animation-duration:4.3s"/>
+<circle class="st" cx="897" cy="477" r="0.8" fill="#fff" style="animation-delay:-2.2s;animation-duration:4.8s"/>
+<circle class="st" cx="41" cy="578" r="1.1" fill="#fff" style="animation-delay:-0.8s;animation-duration:4.9s"/>
+<circle class="st" cx="300" cy="3" r="0.7" fill="#fff" style="animation-delay:-2.1s;animation-duration:2.6s"/>
+<circle class="st" cx="592" cy="302" r="0.8" fill="#fff" style="animation-delay:-3.0s;animation-duration:4.0s"/>
+<circle class="st" cx="965" cy="591" r="1.3" fill="#fff" style="animation-delay:-3.7s;animation-duration:4.6s"/>
+<circle class="st" cx="487" cy="47" r="0.9" fill="#fff" style="animation-delay:-2.5s;animation-duration:4.9s"/>
+<circle class="st" cx="654" cy="391" r="0.6" fill="#fff" style="animation-delay:-2.6s;animation-duration:2.6s"/>
+<circle class="st" cx="143" cy="29" r="1.2" fill="#fff" style="animation-delay:-3.8s;animation-duration:4.0s"/>
+<circle class="st" cx="87" cy="503" r="0.7" fill="#fff" style="animation-delay:-2.8s;animation-duration:4.2s"/>
+<circle class="st" cx="945" cy="113" r="0.7" fill="#fff" style="animation-delay:-1.3s;animation-duration:2.7s"/>
+<circle class="st" cx="945" cy="423" r="0.6" fill="#fff" style="animation-delay:-1.9s;animation-duration:2.7s"/>
+<circle class="st" cx="964" cy="244" r="0.5" fill="#fff" style="animation-delay:-3.0s;animation-duration:3.3s"/>
+<circle class="st" cx="650" cy="532" r="0.6" fill="#fff" style="animation-delay:-2.2s;animation-duration:4.9s"/>
+<circle class="st" cx="227" cy="170" r="1.1" fill="#fff" style="animation-delay:-0.2s;animation-duration:4.5s"/>
+<circle class="st" cx="802" cy="644" r="1.2" fill="#fff" style="animation-delay:-2.3s;animation-duration:3.7s"/>
+<circle class="st" cx="536" cy="432" r="1.4" fill="#fff" style="animation-delay:-0.6s;animation-duration:3.7s"/>
+<circle class="st" cx="450" cy="167" r="0.6" fill="#fff" style="animation-delay:-3.1s;animation-duration:4.0s"/>
+<circle class="st" cx="689" cy="175" r="0.9" fill="#fff" style="animation-delay:-0.6s;animation-duration:2.9s"/>
+<circle class="st" cx="135" cy="441" r="1.3" fill="#fff" style="animation-delay:-2.3s;animation-duration:4.5s"/>
+<circle class="st" cx="79" cy="352" r="0.6" fill="#fff" style="animation-delay:-2.1s;animation-duration:3.1s"/>
+<circle class="st" cx="254" cy="625" r="1.0" fill="#fff" style="animation-delay:-1.0s;animation-duration:3.7s"/>
+<circle class="st" cx="284" cy="541" r="0.9" fill="#fff" style="animation-delay:-3.4s;animation-duration:4.0s"/>
+<circle class="st" cx="651" cy="414" r="1.0" fill="#fff" style="animation-delay:-0.3s;animation-duration:4.5s"/>
+<circle class="st" cx="614" cy="152" r="0.9" fill="#fff" style="animation-delay:-3.8s;animation-duration:4.1s"/>
+<circle class="st" cx="552" cy="361" r="0.6" fill="#fff" style="animation-delay:-2.0s;animation-duration:3.6s"/>
+<circle class="st" cx="643" cy="246" r="0.6" fill="#fff" style="animation-delay:-3.4s;animation-duration:3.1s"/>
+<circle class="st" cx="225" cy="296" r="1.3" fill="#fff" style="animation-delay:-2.8s;animation-duration:2.9s"/>
+<circle class="st" cx="96" cy="340" r="0.6" fill="#fff" style="animation-delay:-0.9s;animation-duration:2.8s"/>
+<circle class="st" cx="864" cy="602" r="1.3" fill="#fff" style="animation-delay:-2.6s;animation-duration:2.6s"/>
+<circle class="st" cx="275" cy="563" r="0.5" fill="#fff" style="animation-delay:-2.0s;animation-duration:4.5s"/>
+<circle class="st" cx="257" cy="236" r="1.1" fill="#fff" style="animation-delay:-2.6s;animation-duration:2.9s"/>
+<circle class="st" cx="790" cy="56" r="0.6" fill="#fff" style="animation-delay:-1.3s;animation-duration:3.0s"/>
+<circle class="st" cx="456" cy="239" r="1.2" fill="#fff" style="animation-delay:-3.3s;animation-duration:4.4s"/>
+<circle class="st" cx="858" cy="172" r="1.1" fill="#fff" style="animation-delay:-3.2s;animation-duration:4.6s"/>
+<circle class="st" cx="421" cy="609" r="0.8" fill="#fff" style="animation-delay:-3.6s;animation-duration:4.2s"/>
+<circle class="st" cx="65" cy="623" r="1.2" fill="#fff" style="animation-delay:-2.2s;animation-duration:4.9s"/>
+<circle class="st" cx="886" cy="545" r="1.2" fill="#fff" style="animation-delay:-2.9s;animation-duration:2.8s"/>
+<circle class="st" cx="586" cy="4" r="1.0" fill="#fff" style="animation-delay:-0.7s;animation-duration:4.3s"/>
+<circle class="st" cx="915" cy="139" r="1.0" fill="#fff" style="animation-delay:-1.1s;animation-duration:4.9s"/>
+<circle class="st" cx="495" cy="118" r="1.1" fill="#fff" style="animation-delay:-1.9s;animation-duration:3.8s"/>
+<circle class="st" cx="450" cy="107" r="0.6" fill="#fff" style="animation-delay:-2.4s;animation-duration:2.8s"/>
+<circle class="st" cx="388" cy="384" r="1.2" fill="#fff" style="animation-delay:-0.6s;animation-duration:3.4s"/>
+<circle class="st" cx="113" cy="162" r="1.4" fill="#fff" style="animation-delay:-2.9s;animation-duration:2.7s"/>
+<circle class="st" cx="982" cy="228" r="1.0" fill="#fff" style="animation-delay:-3.2s;animation-duration:3.1s"/>
+<circle class="st" cx="287" cy="215" r="1.0" fill="#fff" style="animation-delay:-3.9s;animation-duration:2.9s"/>
+<circle class="st" cx="970" cy="391" r="0.9" fill="#fff" style="animation-delay:-0.3s;animation-duration:4.3s"/>
+<circle class="st" cx="77" cy="574" r="0.7" fill="#fff" style="animation-delay:-3.3s;animation-duration:4.4s"/>
+<circle class="st" cx="369" cy="196" r="1.0" fill="#fff" style="animation-delay:-1.9s;animation-duration:3.5s"/>
+<circle class="st" cx="993" cy="232" r="0.8" fill="#fff" style="animation-delay:-3.0s;animation-duration:3.6s"/>
+<circle class="st" cx="258" cy="285" r="0.6" fill="#fff" style="animation-delay:-0.7s;animation-duration:4.5s"/>
+<circle class="st" cx="467" cy="308" r="0.9" fill="#fff" style="animation-delay:-0.7s;animation-duration:2.8s"/>
+<circle class="st" cx="12" cy="403" r="0.8" fill="#fff" style="animation-delay:-2.7s;animation-duration:3.3s"/>
+<circle class="st" cx="780" cy="632" r="0.8" fill="#fff" style="animation-delay:-2.5s;animation-duration:2.9s"/>
+<circle class="st" cx="599" cy="193" r="0.9" fill="#fff" style="animation-delay:-3.3s;animation-duration:4.7s"/>
+<circle class="st" cx="416" cy="462" r="1.0" fill="#fff" style="animation-delay:-1.5s;animation-duration:2.7s"/>
+<circle class="st" cx="51" cy="99" r="0.9" fill="#fff" style="animation-delay:-1.2s;animation-duration:3.0s"/>
+<circle class="st" cx="295" cy="232" r="1.2" fill="#fff" style="animation-delay:-3.2s;animation-duration:4.5s"/>
+<circle class="st" cx="565" cy="29" r="1.2" fill="#fff" style="animation-delay:-3.1s;animation-duration:2.8s"/>
+<circle class="st" cx="241" cy="309" r="0.7" fill="#fff" style="animation-delay:-4.0s;animation-duration:4.1s"/>
+<circle class="st" cx="571" cy="168" r="0.9" fill="#fff" style="animation-delay:-2.2s;animation-duration:4.4s"/>
+<circle class="st" cx="340" cy="287" r="0.8" fill="#fff" style="animation-delay:-1.9s;animation-duration:3.3s"/>
+<circle class="st" cx="244" cy="382" r="1.3" fill="#fff" style="animation-delay:-3.8s;animation-duration:4.9s"/>
+<circle class="st" cx="354" cy="648" r="0.6" fill="#fff" style="animation-delay:-1.1s;animation-duration:3.0s"/>
+<circle class="st" cx="624" cy="174" r="0.8" fill="#fff" style="animation-delay:-0.5s;animation-duration:4.2s"/>
+<circle class="st" cx="631" cy="313" r="1.1" fill="#fff" style="animation-delay:-3.5s;animation-duration:4.9s"/>
+<circle class="st" cx="219" cy="580" r="1.1" fill="#fff" style="animation-delay:-2.9s;animation-duration:2.9s"/>
+<g class="rc" style="animation-delay:0.20s"><g transform="translate(20.0,20)">
+ <rect width="179.2" height="120" rx="14" fill="#13245e" fill-opacity=".55" stroke="#7aa7ff" stroke-opacity=".35"/>
+ <circle cx="157.2" cy="24" r="5" fill="#56B4E9" filter="url(#glow)"/>
+ <text x="18" y="32" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#93a6cf">STARS</text>
+ <text x="18" y="84" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#eaf1ff" filter="url(#glow)" id="tile-st">3</text>
+ <text x="18" y="106" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" fill="#93a6cf">all repos</text>
+</g></g>
+<g class="rc" style="animation-delay:0.32s"><g transform="translate(215.2,20)">
+ <rect width="179.2" height="120" rx="14" fill="#13245e" fill-opacity=".55" stroke="#7aa7ff" stroke-opacity=".35"/>
+ <circle cx="157.2" cy="24" r="5" fill="#E69F00" filter="url(#glow)"/>
+ <text x="18" y="32" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#93a6cf">FORKS</text>
+ <text x="18" y="84" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#eaf1ff" filter="url(#glow)" id="tile-fk">0</text>
+ <text x="18" y="106" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" fill="#93a6cf">all repos</text>
+</g></g>
+<g class="rc" style="animation-delay:0.44s"><g transform="translate(410.4,20)">
+ <rect width="179.2" height="120" rx="14" fill="#13245e" fill-opacity=".55" stroke="#7aa7ff" stroke-opacity=".35"/>
+ <circle cx="157.2" cy="24" r="5" fill="#CC79A7" filter="url(#glow)"/>
+ <text x="18" y="32" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#93a6cf">FOLLOWERS</text>
+ <text x="18" y="84" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#eaf1ff" filter="url(#glow)" id="tile-fo">6</text>
+ <text x="18" y="106" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" fill="#93a6cf">all repos</text>
+</g></g>
+<g class="rc" style="animation-delay:0.56s"><g transform="translate(605.6,20)">
+ <rect width="179.2" height="120" rx="14" fill="#13245e" fill-opacity=".55" stroke="#7aa7ff" stroke-opacity=".35"/>
+ <circle cx="157.2" cy="24" r="5" fill="#56B4E9" filter="url(#glow)"/>
+ <text x="18" y="32" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#93a6cf">CONTRIBUTIONS</text>
+ <text x="18" y="84" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#eaf1ff" filter="url(#glow)" id="tile-co">566</text>
+ <text x="18" y="106" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" fill="#93a6cf">last year</text>
+</g></g>
+<g class="rc" style="animation-delay:0.68s"><g transform="translate(800.8,20)">
+ <rect width="179.2" height="120" rx="14" fill="#13245e" fill-opacity=".55" stroke="#7aa7ff" stroke-opacity=".35"/>
+ <circle cx="157.2" cy="24" r="5" fill="#E69F00" filter="url(#glow)"/>
+ <text x="18" y="32" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#93a6cf">REPOSITORIES</text>
+ <text x="18" y="84" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="38" font-weight="700" fill="#eaf1ff" filter="url(#glow)" id="tile-re">16</text>
+ <text x="18" y="106" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11" fill="#93a6cf">public, own</text>
+</g></g>
+
+<g transform="translate(20,160)">
+ <rect width="470" height="250" rx="14" fill="#13245e" fill-opacity=".5" stroke="#7aa7ff" stroke-opacity=".3"/>
+ <text x="20" y="30" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#eaf1ff">Daily contributions · last 30 days</text>
+ <text x="450" y="30" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#56B4E9" id="dc-sum">29 total</text>
+ <line x1="46" x2="450" y1="212.0" y2="212.0" stroke="#7aa7ff" stroke-opacity="0.25"/><text x="38" y="216.0" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">0</text><line x1="46" x2="450" y1="171.5" y2="171.5" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="175.5" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">2.5</text><line x1="46" x2="450" y1="131.0" y2="131.0" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="135.0" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">5</text><line x1="46" x2="450" y1="90.5" y2="90.5" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="94.5" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">7.5</text><line x1="46" x2="450" y1="50.0" y2="50.0" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="54.0" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">10</text><text x="46.0" y="232" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">Nov 7</text><text x="255.0" y="232" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">Nov 22</text><text x="450.0" y="232" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">Dec 6</text>
+ <linearGradient id="agdc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#56B4E9" stop-opacity=".35"/><stop offset="1" stop-color="#56B4E9" stop-opacity="0"/></linearGradient>
+ <path class="ar" d="M46.0 163.4 L59.9 163.4 L73.9 212.0 L87.8 212.0 L101.7 195.8 L115.7 179.6 L129.6 82.4 L143.5 163.4 L157.4 212.0 L171.4 163.4 L185.3 163.4 L199.2 212.0 L213.2 212.0 L227.1 212.0 L241.0 179.6 L255.0 212.0 L268.9 212.0 L282.8 212.0 L296.8 212.0 L310.7 212.0 L324.6 195.8 L338.6 212.0 L352.5 212.0 L366.4 212.0 L380.3 212.0 L394.3 212.0 L408.2 212.0 L422.1 212.0 L436.1 212.0 L450.0 212.0 L450.0 212 L46.0 212 Z" fill="url(#agdc)"/>
+ <path class="ln" d="M46.0 163.4 L59.9 163.4 L73.9 212.0 L87.8 212.0 L101.7 195.8 L115.7 179.6 L129.6 82.4 L143.5 163.4 L157.4 212.0 L171.4 163.4 L185.3 163.4 L199.2 212.0 L213.2 212.0 L227.1 212.0 L241.0 179.6 L255.0 212.0 L268.9 212.0 L282.8 212.0 L296.8 212.0 L310.7 212.0 L324.6 195.8 L338.6 212.0 L352.5 212.0 L366.4 212.0 L380.3 212.0 L394.3 212.0 L408.2 212.0 L422.1 212.0 L436.1 212.0 L450.0 212.0" pathLength="1" fill="none" stroke="#56B4E9" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+ <circle class="pp" cx="46.0" cy="163.4" r="2.6" fill="#56B4E9" style="animation-delay:0.60s"/><circle class="pp" cx="59.9" cy="163.4" r="2.6" fill="#56B4E9" style="animation-delay:0.66s"/><circle class="pp" cx="73.9" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:0.72s"/><circle class="pp" cx="87.8" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:0.78s"/><circle class="pp" cx="101.7" cy="195.8" r="2.6" fill="#56B4E9" style="animation-delay:0.84s"/><circle class="pp" cx="115.7" cy="179.6" r="2.6" fill="#56B4E9" style="animation-delay:0.90s"/><circle class="pp" cx="129.6" cy="82.4" r="2.6" fill="#56B4E9" style="animation-delay:0.96s"/><circle class="pp" cx="143.5" cy="163.4" r="2.6" fill="#56B4E9" style="animation-delay:1.02s"/><circle class="pp" cx="157.4" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.08s"/><circle class="pp" cx="171.4" cy="163.4" r="2.6" fill="#56B4E9" style="animation-delay:1.14s"/><circle class="pp" cx="185.3" cy="163.4" r="2.6" fill="#56B4E9" style="animation-delay:1.20s"/><circle class="pp" cx="199.2" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.26s"/><circle class="pp" cx="213.2" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.32s"/><circle class="pp" cx="227.1" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.38s"/><circle class="pp" cx="241.0" cy="179.6" r="2.6" fill="#56B4E9" style="animation-delay:1.44s"/><circle class="pp" cx="255.0" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.50s"/><circle class="pp" cx="268.9" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.56s"/><circle class="pp" cx="282.8" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.62s"/><circle class="pp" cx="296.8" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.68s"/><circle class="pp" cx="310.7" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.74s"/><circle class="pp" cx="324.6" cy="195.8" r="2.6" fill="#56B4E9" style="animation-delay:1.80s"/><circle class="pp" cx="338.6" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.86s"/><circle class="pp" cx="352.5" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.92s"/><circle class="pp" cx="366.4" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:1.98s"/><circle class="pp" cx="380.3" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:2.04s"/><circle class="pp" cx="394.3" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:2.10s"/><circle class="pp" cx="408.2" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:2.16s"/><circle class="pp" cx="422.1" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:2.22s"/><circle class="pp" cx="436.1" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:2.28s"/><circle class="pp" cx="450.0" cy="212.0" r="2.6" fill="#56B4E9" style="animation-delay:2.34s"/>
+</g>
+
+<g transform="translate(510,160)">
+ <rect width="470" height="250" rx="14" fill="#13245e" fill-opacity=".5" stroke="#7aa7ff" stroke-opacity=".3"/>
+ <text x="20" y="30" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#eaf1ff">Cumulative forks · last 30 days</text>
+ <text x="450" y="30" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#E69F00" id="cf-sum">0 now</text>
+ <line x1="46" x2="450" y1="212.0" y2="212.0" stroke="#7aa7ff" stroke-opacity="0.25"/><text x="38" y="216.0" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">0</text><line x1="46" x2="450" y1="171.5" y2="171.5" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="175.5" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">0.25</text><line x1="46" x2="450" y1="131.0" y2="131.0" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="135.0" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">0.5</text><line x1="46" x2="450" y1="90.5" y2="90.5" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="94.5" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">0.75</text><line x1="46" x2="450" y1="50.0" y2="50.0" stroke="#7aa7ff" stroke-opacity="0.1"/><text x="38" y="54.0" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">1</text><text x="46.0" y="232" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">Nov 7</text><text x="255.0" y="232" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">Nov 22</text><text x="450.0" y="232" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">Dec 6</text>
+ <linearGradient id="agcf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E69F00" stop-opacity=".35"/><stop offset="1" stop-color="#E69F00" stop-opacity="0"/></linearGradient>
+ <path class="ar" d="M46.0 212.0 L59.9 212.0 L73.9 212.0 L87.8 212.0 L101.7 212.0 L115.7 212.0 L129.6 212.0 L143.5 212.0 L157.4 212.0 L171.4 212.0 L185.3 212.0 L199.2 212.0 L213.2 212.0 L227.1 212.0 L241.0 212.0 L255.0 212.0 L268.9 212.0 L282.8 212.0 L296.8 212.0 L310.7 212.0 L324.6 212.0 L338.6 212.0 L352.5 212.0 L366.4 212.0 L380.3 212.0 L394.3 212.0 L408.2 212.0 L422.1 212.0 L436.1 212.0 L450.0 212.0 L450.0 212 L46.0 212 Z" fill="url(#agcf)"/>
+ <path class="ln" d="M46.0 212.0 L59.9 212.0 L73.9 212.0 L87.8 212.0 L101.7 212.0 L115.7 212.0 L129.6 212.0 L143.5 212.0 L157.4 212.0 L171.4 212.0 L185.3 212.0 L199.2 212.0 L213.2 212.0 L227.1 212.0 L241.0 212.0 L255.0 212.0 L268.9 212.0 L282.8 212.0 L296.8 212.0 L310.7 212.0 L324.6 212.0 L338.6 212.0 L352.5 212.0 L366.4 212.0 L380.3 212.0 L394.3 212.0 L408.2 212.0 L422.1 212.0 L436.1 212.0 L450.0 212.0" pathLength="1" fill="none" stroke="#E69F00" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+ <circle class="pp" cx="46.0" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:0.60s"/><circle class="pp" cx="59.9" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:0.66s"/><circle class="pp" cx="73.9" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:0.72s"/><circle class="pp" cx="87.8" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:0.78s"/><circle class="pp" cx="101.7" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:0.84s"/><circle class="pp" cx="115.7" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:0.90s"/><circle class="pp" cx="129.6" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:0.96s"/><circle class="pp" cx="143.5" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.02s"/><circle class="pp" cx="157.4" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.08s"/><circle class="pp" cx="171.4" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.14s"/><circle class="pp" cx="185.3" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.20s"/><circle class="pp" cx="199.2" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.26s"/><circle class="pp" cx="213.2" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.32s"/><circle class="pp" cx="227.1" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.38s"/><circle class="pp" cx="241.0" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.44s"/><circle class="pp" cx="255.0" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.50s"/><circle class="pp" cx="268.9" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.56s"/><circle class="pp" cx="282.8" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.62s"/><circle class="pp" cx="296.8" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.68s"/><circle class="pp" cx="310.7" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.74s"/><circle class="pp" cx="324.6" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.80s"/><circle class="pp" cx="338.6" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.86s"/><circle class="pp" cx="352.5" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.92s"/><circle class="pp" cx="366.4" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:1.98s"/><circle class="pp" cx="380.3" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:2.04s"/><circle class="pp" cx="394.3" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:2.10s"/><circle class="pp" cx="408.2" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:2.16s"/><circle class="pp" cx="422.1" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:2.22s"/><circle class="pp" cx="436.1" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:2.28s"/><circle class="pp" cx="450.0" cy="212.0" r="2.6" fill="#E69F00" style="animation-delay:2.34s"/>
+</g>
+
+<g transform="translate(20,430)">
+ <rect width="470" height="230" rx="14" fill="#13245e" fill-opacity=".5" stroke="#7aa7ff" stroke-opacity=".3"/>
+ <text x="20" y="30" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#eaf1ff">Languages by bytes</text>
+ <circle cx="100" cy="129.0" r="62" fill="none" stroke="#7aa7ff" stroke-opacity=".08" stroke-width="24"/>
+ <circle cx="100" cy="129.0" r="62" fill="none" stroke="#56B4E9" stroke-width="24" stroke-dashoffset="-0.0" transform="rotate(-90 100 129.0)" style="stroke-dasharray:286.1 389.6;animation:dl0 1.4s cubic-bezier(.3,.8,.3,1) 0.60s both"/><circle cx="100" cy="129.0" r="62" fill="none" stroke="#E69F00" stroke-width="24" stroke-dashoffset="-288.1" transform="rotate(-90 100 129.0)" style="stroke-dasharray:43.1 389.6;animation:dl1 1.4s cubic-bezier(.3,.8,.3,1) 0.85s both"/><circle cx="100" cy="129.0" r="62" fill="none" stroke="#CC79A7" stroke-width="24" stroke-dashoffset="-333.2" transform="rotate(-90 100 129.0)" style="stroke-dasharray:54.4 389.6;animation:dl2 1.4s cubic-bezier(.3,.8,.3,1) 1.10s both"/>
+ <text x="100" y="135.0" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#eaf1ff" filter="url(#glow)">3</text>
+ <text x="100" y="151.0" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">groups</text>
+ <g class="rc" style="animation-delay:0.90s"><rect x="210" y="59" width="14" height="14" rx="4" fill="#56B4E9"/><text x="234" y="71" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#eaf1ff">Python</text><text x="450" y="71" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#bcd3ff" class="lv">73.9%</text></g><g class="rc" style="animation-delay:1.10s"><rect x="210" y="99" width="14" height="14" rx="4" fill="#E69F00"/><text x="234" y="111" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#eaf1ff">HTML</text><text x="450" y="111" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#bcd3ff" class="lv">11.6%</text></g><g class="rc" style="animation-delay:1.30s"><rect x="210" y="139" width="14" height="14" rx="4" fill="#CC79A7"/><text x="234" y="151" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#eaf1ff">Other</text><text x="450" y="151" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#bcd3ff" class="lv">14.5%</text></g>
+</g>
+
+<g transform="translate(510,430)">
+ <rect width="470" height="230" rx="14" fill="#13245e" fill-opacity=".5" stroke="#7aa7ff" stroke-opacity=".3"/>
+ <text x="20" y="30" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#eaf1ff">Stars by repo</text>
+ <circle cx="100" cy="129.0" r="62" fill="none" stroke="#7aa7ff" stroke-opacity=".08" stroke-width="24"/>
+ <circle cx="100" cy="129.0" r="62" fill="none" stroke="#56B4E9" stroke-width="24" stroke-dashoffset="-0.0" transform="rotate(-90 100 129.0)" style="stroke-dasharray:127.9 389.6;animation:ds0 1.4s cubic-bezier(.3,.8,.3,1) 0.60s both"/><circle cx="100" cy="129.0" r="62" fill="none" stroke="#E69F00" stroke-width="24" stroke-dashoffset="-129.9" transform="rotate(-90 100 129.0)" style="stroke-dasharray:127.9 389.6;animation:ds1 1.4s cubic-bezier(.3,.8,.3,1) 0.85s both"/><circle cx="100" cy="129.0" r="62" fill="none" stroke="#CC79A7" stroke-width="24" stroke-dashoffset="-259.7" transform="rotate(-90 100 129.0)" style="stroke-dasharray:127.9 389.6;animation:ds2 1.4s cubic-bezier(.3,.8,.3,1) 1.10s both"/>
+ <text x="100" y="135.0" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="700" fill="#eaf1ff" filter="url(#glow)">3</text>
+ <text x="100" y="151.0" text-anchor="middle" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="10.5" fill="#93a6cf">stars</text>
+ <g class="rc" style="animation-delay:0.90s"><rect x="210" y="59" width="14" height="14" rx="4" fill="#56B4E9"/><text x="234" y="71" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#eaf1ff">Jarvis-AI-Assistant</text><text x="450" y="71" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#bcd3ff" class="lv">1 star</text></g><g class="rc" style="animation-delay:1.10s"><rect x="210" y="99" width="14" height="14" rx="4" fill="#E69F00"/><text x="234" y="111" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#eaf1ff">Soc_bot</text><text x="450" y="111" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#bcd3ff" class="lv">1 star</text></g><g class="rc" style="animation-delay:1.30s"><rect x="210" y="139" width="14" height="14" rx="4" fill="#CC79A7"/><text x="234" y="151" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" font-weight="700" fill="#eaf1ff">YushaCyber</text><text x="450" y="151" text-anchor="end" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="13" fill="#bcd3ff" class="lv">1 star</text></g>
+</g>
+</g>
+<rect x=".5" y=".5" width="999" height="679" rx="18" fill="none" stroke="#7aa7ff" stroke-opacity=".22"/>
+</svg>
