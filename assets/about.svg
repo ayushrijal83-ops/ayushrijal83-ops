@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="540" viewBox="0 0 1000 540" role="img" aria-labelledby="t">
-<title id="t">ID card for Ayush Rijal (AI/ML &amp; Cybersecurity Dev) and featured repositories: Soc_bot, YushaCyber, Jarvis-AI-Assistant, ayushrijal.com.np</title>
+<title id="t">ID card for Ayush Rijal (AI/ML &amp; Cybersecurity Dev) and featured repositories: Soc_bot, YushaCyber, Jarvis-AI-Assistant, QuickJunction</title>
 <style>
 .au{animation:drift 20s ease-in-out infinite alternate}.a1{animation-duration:26s;animation-direction:alternate-reverse}.a2{animation-duration:31s}
 @keyframes drift{from{transform:translate(-30px,-12px) scale(1)}to{transform:translate(40px,18px) scale(1.12)}}
@@ -169,15 +169,15 @@
 <g class="rc" style="animation-delay:1.04s"><g transform="translate(683,278)">
  <rect width="295" height="226" rx="14" fill="#13245e" fill-opacity=".55" stroke="#7aa7ff" stroke-opacity=".35"/>
  <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.71 1.71.75.75 0 0 1-1.06 1.06A2.49 2.49 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.71A2.5 2.5 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.09a.25.25 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" transform="translate(20,23) scale(1.05)" fill="#7aa7ff"/>
- <text x="46" y="37" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#bcd3ff" class="rn">ayushrijal.com.np</text>
- <text x="20" y="74" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#eaf1ff" fill-opacity=".82">My personal site: a working archive of my</text><text x="20" y="93" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#eaf1ff" fill-opacity=".82">software, machine-learning and security</text><text x="20" y="112" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#eaf1ff" fill-opacity=".82">work.</text>
- <text x="20" y="182" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11.5" fill="#93a6cf">Updated Dec 10, 2026</text>
- <circle cx="26" cy="204" r="6" fill="#663399"/>
- <text x="38" y="208" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#eaf1ff">CSS</text>
- <path d="M8 .25a.75.75 0 0 1 .67.42l1.88 3.8 4.2.61a.75.75 0 0 1 .41 1.28l-3.04 2.96.72 4.18a.75.75 0 0 1-1.09.79L8 12.31l-3.75 1.98a.75.75 0 0 1-1.09-.79l.72-4.18L.84 6.36a.75.75 0 0 1 .41-1.28l4.2-.61L7.33.67A.75.75 0 0 1 8 .25Z" transform="translate(74,196) scale(.95)" fill="#E69F00"/>
- <text x="93" y="208" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#eaf1ff" class="rs">0</text>
- <path d="M5 5.37v.88A1.75 1.75 0 0 0 6.75 8h2.5A1.75 1.75 0 0 0 11 6.25v-.88a2.25 2.25 0 1 1 1.5 0v.88A3.25 3.25 0 0 1 9.25 9.5h-.5v1.13a2.25 2.25 0 1 1-1.5 0V9.5h-.5A3.25 3.25 0 0 1 3.5 6.25v-.88a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z" transform="translate(118,196) scale(.95)" fill="#7aa7ff"/>
- <text x="137" y="208" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#eaf1ff" class="rf">0</text>
+ <text x="46" y="37" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#bcd3ff" class="rn">QuickJunction</text>
+ <text x="20" y="74" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12.5" fill="#eaf1ff" fill-opacity=".82">complete hotel management software</text>
+ <text x="20" y="182" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="11.5" fill="#93a6cf">Updated Dec 11, 2026</text>
+ <circle cx="26" cy="204" r="6" fill="#3572A5"/>
+ <text x="38" y="208" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#eaf1ff">Python</text>
+ <path d="M8 .25a.75.75 0 0 1 .67.42l1.88 3.8 4.2.61a.75.75 0 0 1 .41 1.28l-3.04 2.96.72 4.18a.75.75 0 0 1-1.09.79L8 12.31l-3.75 1.98a.75.75 0 0 1-1.09-.79l.72-4.18L.84 6.36a.75.75 0 0 1 .41-1.28l4.2-.61L7.33.67A.75.75 0 0 1 8 .25Z" transform="translate(92,196) scale(.95)" fill="#E69F00"/>
+ <text x="111" y="208" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#eaf1ff" class="rs">0</text>
+ <path d="M5 5.37v.88A1.75 1.75 0 0 0 6.75 8h2.5A1.75 1.75 0 0 0 11 6.25v-.88a2.25 2.25 0 1 1 1.5 0v.88A3.25 3.25 0 0 1 9.25 9.5h-.5v1.13a2.25 2.25 0 1 1-1.5 0V9.5h-.5A3.25 3.25 0 0 1 3.5 6.25v-.88a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z" transform="translate(136,196) scale(.95)" fill="#7aa7ff"/>
+ <text x="155" y="208" font-family="'Segoe UI',Verdana,'DejaVu Sans',Helvetica,Arial,sans-serif" font-size="12" fill="#eaf1ff" class="rf">0</text>
 </g></g>
 </g>
 <rect x=".5" y=".5" width="999" height="539" rx="18" fill="none" stroke="#7aa7ff" stroke-opacity=".22"/>
