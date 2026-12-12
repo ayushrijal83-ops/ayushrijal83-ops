@@ -13,11 +13,11 @@
 
 <p align="center"><img src="assets/header-about.svg" width="100%" alt="About me and featured projects"/></p>
 <p align="center"><img src="assets/about.svg" width="100%" alt="Developer ID card for Ayush Rijal next to featured repositories"/></p>
-<p align="center"><a href="https://github.com/ayushrijal83-ops/Soc_bot">Soc_bot</a> · <a href="https://github.com/ayushrijal83-ops/YushaCyber">YushaCyber</a> · <a href="https://github.com/ayushrijal83-ops/Jarvis-AI-Assistant">Jarvis-AI-Assistant</a> · <a href="https://github.com/ayushrijal83-ops/QuickJunction">QuickJunction</a></p>
+<p align="center"><a href="https://github.com/ayushrijal83-ops/Soc_bot">Soc_bot</a> · <a href="https://github.com/ayushrijal83-ops/YushaCyber">YushaCyber</a> · <a href="https://github.com/ayushrijal83-ops/Jarvis-AI-Assistant">Jarvis-AI-Assistant</a> · <a href="https://github.com/ayushrijal83-ops/ayushrijal.com.np">ayushrijal.com.np</a></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <p align="center"><img src="assets/header-stats.svg" width="100%" alt="GitHub Stats"/></p>
-<p align="center"><img src="assets/stats.svg" width="100%" alt="GitHub stats: 3 stars, 0 forks, 6 followers, 582 contributions last year, 16 repositories"/></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="GitHub stats: 3 stars, 0 forks, 6 followers, 583 contributions last year, 17 repositories"/></p>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by"/></p>
