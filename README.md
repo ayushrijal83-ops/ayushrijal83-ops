@@ -18,6 +18,6 @@
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
 
 <p align="center"><img src="assets/header-stats.svg" width="100%" alt="GitHub Stats"/></p>
-<p align="center"><img src="assets/stats.svg" width="100%" alt="GitHub stats: 3 stars, 0 forks, 6 followers, 592 contributions last year, 18 repositories"/></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="GitHub stats: 3 stars, 0 forks, 6 followers, 593 contributions last year, 18 repositories"/></p>
 
 <p align="center"><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by"/></p>
